@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Produtos Tecnológicos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <i class="fas fa-laptop-code"></i>
+                <span>TechStore</span>
+            </div>
+            <nav class="header__nav">
+                <ul class="header__menu">
+                    <li><a href="#produtos" class="header__link">Produtos</a></li>
+                    <li><a href="#sobre" class="header__link">Sobre</a></li>
+                    <li><a href="#contato" class="header__link">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <button class="header__search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="header__cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="header__cart-count">3</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero__container">
+            <div class="hero__content">
+                <h1 class="hero__title">Tecnologia de Ponta</h1>
+                <p class="hero__subtitle">Descubra os melhores produtos tecnológicos com qualidade e preço justo</p>
+                <a href="#produtos" class="hero__cta">Ver Produtos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produtos Section -->
+    <section id="produtos" class="produtos-section">
+        <div class="produtos-section__container">
+            <div class="produtos-section__header">
+                <h2 class="produtos-section__title">Nossos Produtos</h2>
+                <p class="produtos-section__subtitle">Produtos selecionados com as melhores tecnologias</p>
+            </div>
+
+            <div class="produtos">
+                <div class="produto">
+                    <div class="produto__badge produto__badge--novo">Novo</div>
+                    <img class="produto__imagem"
+                        src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&h=300&fit=crop"
+                        alt="Fones de ouvido">
+                    <div class="produto__content">
+                        <h4 class="produto__nome">Fones de Ouvido Pro</h4>
+                        <p class="produto__descricao">
+                            Fones de ouvido wireless com cancelamento de ruído ativo
+                        </p>
+                        <div class="produto__rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="produto__rating-text">(128 avaliações)</span>
+                        </div>
+                        <div class="produto__price">
+                            <span class="produto__price-current">R$ 299,90</span>
+                            <span class="produto__price-old">R$ 399,90</span>
+                        </div>
+                        <button class="produto__btn">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <div class="produto produto--destaque">
+                    <div class="produto__badge produto__badge--destaque">Destaque</div>
+                    <img class="produto__imagem"
+                        src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&h=300&fit=crop"
+                        alt="Smartphone">
+                    <div class="produto__content">
+                        <h4 class="produto__nome">Smartphone Ultra</h4>
+                        <p class="produto__descricao">
+                            Smartphone de última geração com câmera profissional e 5G
+                        </p>
+                        <div class="produto__rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="produto__rating-text">(256 avaliações)</span>
+                        </div>
+                        <div class="produto__price">
+                            <span class="produto__price-current">R$ 2.499,90</span>
+                            <span class="produto__price-old">R$ 2.999,90</span>
+                        </div>
+                        <button class="produto__btn produto__btn--destaque">Comprar Agora</button>
+                    </div>
+                </div>
+
+                <div class="produto">
+                    <div class="produto__badge produto__badge--promocao">-20%</div>
+                    <img class="produto__imagem"
+                        src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=300&h=300&fit=crop"
+                        alt="Smartwatch">
+                    <div class="produto__content">
+                        <h4 class="produto__nome">Smartwatch Health</h4>
+                        <p class="produto__descricao">
+                            Relógio inteligente com monitor cardíaco e GPS integrado
+                        </p>
+                        <div class="produto__rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span class="produto__rating-text">(89 avaliações)</span>
+                        </div>
+                        <div class="produto__price">
+                            <span class="produto__price-current">R$ 599,90</span>
+                            <span class="produto__price-old">R$ 749,90</span>
+                        </div>
+                        <button class="produto__btn">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="sobre-section">
+        <div class="sobre-section__container">
+            <div class="sobre-section__content">
+                <h2 class="sobre-section__title">Sobre a TechStore</h2>
+                <p class="sobre-section__text">
+                    Somos especialistas em tecnologia, oferecendo os melhores produtos
+                    com garantia de qualidade e suporte técnico especializado.
+                </p>
+                <div class="sobre-section__features">
+                    <div class="sobre-section__feature">
+                        <i class="fas fa-shipping-fast"></i>
+                        <h3>Entrega Rápida</h3>
+                        <p>Entrega em até 24h</p>
+                    </div>
+                    <div class="sobre-section__feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Garantia Estendida</h3>
+                        <p>2 anos de garantia</p>
+                    </div>
+                    <div class="sobre-section__feature">
+                        <i class="fas fa-headset"></i>
+                        <h3>Suporte 24/7</h3>
+                        <p>Atendimento especializado</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contato" class="footer">
+        <div class="footer__container">
+            <div class="footer__section">
+                <h3 class="footer__title">TechStore</h3>
+                <p class="footer__text">Sua loja de tecnologia de confiança</p>
+                <div class="footer__social">
+                    <a href="#" class="footer__social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="footer__social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="footer__social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer__section">
+                <h4 class="footer__subtitle">Contato</h4>
+                <p><i class="fas fa-phone"></i> (11) 9999-9999</p>
+                <p><i class="fas fa-envelope"></i> contato@techstore.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> São Paulo, SP</p>
+            </div>
+            <div class="footer__section">
+                <h4 class="footer__subtitle">Links Úteis</h4>
+                <ul class="footer__links">
+                    <li><a href="#" class="footer__link">Política de Privacidade</a></li>
+                    <li><a href="#" class="footer__link">Termos de Uso</a></li>
+                    <li><a href="#" class="footer__link">Trocas e Devoluções</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>&copy; 2024 TechStore. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+<!-- Modal do Carrinho -->
+<div id="cartModal" class="cart-modal">
+    <div class="cart-modal__overlay"></div>
+    <div class="cart-modal__content">
+        <div class="cart-modal__header">
+            <h3>Carrinho de Compras</h3>
+            <button class="cart-modal__close" id="closeCart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-modal__body">
+            <div id="cartItems" class="cart-items">
+                <!-- Items do carrinho serão inseridos aqui -->
+            </div>
+            <div class="cart-modal__empty" id="cartEmpty">
+                <i class="fas fa-shopping-cart"></i>
+                <p>Seu carrinho está vazio</p>
+            </div>
+        </div>
+        <div class="cart-modal__footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">R$ 0,00</span>
+            </div>
+            <button class="cart-checkout" id="checkoutBtn">
+                Finalizar Compra
+            </button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Rolagem suave para todos os links internos
+    document.addEventListener('DOMContentLoaded', function () {
+        const links = document.querySelectorAll('a[href^="#"]');
+
+        links.forEach(link => {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+
+                if (targetElement) {
+                    const headerHeight = 80; // Altura do header fixo
+                    const targetPosition = targetElement.offsetTop - headerHeight;
+
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    });
+
+    // Sistema do Carrinho de Compras
+    class ShoppingCart {
+        constructor() {
+            this.items = [];
+            this.init();
+        }
+
+        init() {
+            this.loadCart();
+            this.updateCartDisplay();
+            this.bindEvents();
+        }
+
+        bindEvents() {
+            // Botão do carrinho no header
+            document.querySelector('.header__cart-btn').addEventListener('click', () => {
+                this.openCart();
+            });
+
+            // Botão fechar carrinho
+            document.getElementById('closeCart').addEventListener('click', () => {
+                this.closeCart();
+            });
+
+            // Overlay para fechar
+            document.querySelector('.cart-modal__overlay').addEventListener('click', () => {
+                this.closeCart();
+            });
+
+            // Botão finalizar compra
+            document.getElementById('checkoutBtn').addEventListener('click', () => {
+                this.checkout();
+            });
+
+            // Adicionar produtos ao carrinho
+            document.querySelectorAll('.produto__btn').forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    const produto = e.target.closest('.produto');
+                    const productData = this.getProductData(produto);
+                    this.addToCart(productData);
+                });
+            });
+        }
+
+        getProductData(produto) {
+            return {
+                id: Date.now() + Math.random(), // ID único
+                name: produto.querySelector('.produto__nome').textContent,
+                price: produto.querySelector('.produto__price-current').textContent,
+                image: produto.querySelector('.produto__imagem').src,
+                quantity: 1
+            };
+        }
+
+        addToCart(product) {
+            const existingItem = this.items.find(item => item.name === product.name);
+
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                this.items.push(product);
+            }
+
+            this.saveCart();
+            this.updateCartDisplay();
+            this.showNotification('Produto adicionado ao carrinho!');
+        }
+
+        removeFromCart(productId) {
+            this.items = this.items.filter(item => item.id !== productId);
+            this.saveCart();
+            this.updateCartDisplay();
+        }
+
+        updateQuantity(productId, newQuantity) {
+            const item = this.items.find(item => item.id === productId);
+            if (item) {
+                if (newQuantity <= 0) {
+                    this.removeFromCart(productId);
+                } else {
+                    item.quantity = newQuantity;
+                    this.saveCart();
+                    this.updateCartDisplay();
+                }
+            }
+        }
+
+        getTotal() {
+            return this.items.reduce((total, item) => {
+                const price = parseFloat(item.price.replace('R$ ', '').replace(',', '.'));
+                return total + (price * item.quantity);
+            }, 0);
+        }
+
+        saveCart() {
+            localStorage.setItem('cart', JSON.stringify(this.items));
+        }
+
+        loadCart() {
+            const savedCart = localStorage.getItem('cart');
+            if (savedCart) {
+                this.items = JSON.parse(savedCart);
+            }
+        }
+
+        updateCartDisplay() {
+            const cartItems = document.getElementById('cartItems');
+            const cartEmpty = document.getElementById('cartEmpty');
+            const cartTotal = document.getElementById('cartTotal');
+            const cartCount = document.querySelector('.header__cart-count');
+
+            if (this.items.length === 0) {
+                cartItems.innerHTML = '';
+                cartEmpty.style.display = 'flex';
+                cartCount.style.display = 'none';
+            } else {
+                cartEmpty.style.display = 'none';
+                cartCount.style.display = 'block';
+                cartCount.textContent = this.items.reduce((total, item) => total + item.quantity, 0);
+
+                cartItems.innerHTML = this.items.map(item => `
+                <div class="cart-item" data-id="${item.id}">
+                    <img src="${item.image}" alt="${item.name}" class="cart-item__image">
+                    <div class="cart-item__content">
+                        <h4 class="cart-item__name">${item.name}</h4>
+                        <div class="cart-item__price">${item.price}</div>
+                        <div class="cart-item__quantity">
+                            <button class="quantity-btn" onclick="cart.updateQuantity(${item.id}, ${item.quantity - 1})">-</button>
+                            <span>${item.quantity}</span>
+                            <button class="quantity-btn" onclick="cart.updateQuantity(${item.id}, ${item.quantity + 1})">+</button>
+                        </div>
+                    </div>
+                    <button class="cart-item__remove" onclick="cart.removeFromCart(${item.id})">
+                        <i class="fas fa-trash"></i>
+                    </button>
+                </div>
+            `).join('');
+            }
+
+            cartTotal.textContent = `R$ ${this.getTotal().toFixed(2).replace('.', ',')}`;
+        }
+
+        openCart() {
+            document.getElementById('cartModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        closeCart() {
+            document.getElementById('cartModal').classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        checkout() {
+            if (this.items.length === 0) {
+                alert('Seu carrinho está vazio!');
+                return;
+            }
+
+            alert('Compra finalizada! Obrigado por escolher a TechStore!');
+            this.items = [];
+            this.saveCart();
+            this.updateCartDisplay();
+            this.closeCart();
+        }
+
+        showNotification(message) {
+            const notification = document.createElement('div');
+            notification.className = 'notification';
+            notification.textContent = message;
+            document.body.appendChild(notification);
+
+            setTimeout(() => {
+                notification.classList.add('show');
+            }, 100);
+
+            setTimeout(() => {
+                notification.classList.remove('show');
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 300);
+            }, 2000);
+        }
+    }
+
+    // Inicializar carrinho
+    const cart = new ShoppingCart();
+</script>
+
+</html>
